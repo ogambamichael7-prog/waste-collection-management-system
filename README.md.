@@ -1,0 +1,50 @@
+# Waste Collection and Management System (WCMS)
+
+## 1. Project Overview
+The Waste Collection and Management System is a web-based application designed to improve the management and coordination of waste collection activities. It provides an organised platform for administrators to manage collection locations, teams, schedules and collection records.
+
+## 2. Problem Statement
+Manual waste collection management can lead to poor coordination, missed collection schedules, inaccurate records and difficulties tracking completed activities. This system aims to improve record management and make waste collection activities easier to organise.
+
+## 3. Project Objectives
+- To manage waste collection locations.
+- To register and manage waste collection teams.
+- To create and manage collection schedules.
+- To record and monitor collection activities.
+- To provide a dashboard for viewing system statistics.
+
+## 4. Technologies Used
+- **HTML:** Web page structure.
+- **CSS:** Styling and responsive layout.
+- **JavaScript:** Client-side interactivity and charts.
+- **PHP:** Server-side processing and application logic.
+- **MySQL:** Database storage and management.
+- **XAMPP:** Local development and testing environment.
+- **GitHub:** Source code hosting and version control.
+
+## 5. Main System Features
+- Administrator login and registration.
+- Dashboard with system statistics and charts.
+- Location management.
+- Waste collection team management.
+- Collection schedule management.
+- Collection records management.
+- Collection status monitoring.
+
+## 6. Installation and Setup
+1. Install XAMPP on your computer.
+2. Copy the project folder into the `htdocs` directory.
+3. Start Apache and MySQL from XAMPP Control Panel.
+4. Open phpMyAdmin using `http://localhost/phpmyadmin`.
+5. Create the project database.
+6. Import the provided `.sql` database file.
+7. Configure the database connection details in the project's database configuration file.
+8. Open the project through `http://localhost/your-project-folder/`.
+
+## 7. Project Purpose
+This project was developed as part of the BIT221 Internet Programming / DIT142 Introduction to Web Applications Development final project at Africa International University.
+
+## 8. Developer
+Developed by: Michael Ogamba  
+Africa International University  
+School of Computing and Emerging Technologies (SCET)
